@@ -1,41 +1,51 @@
-# 👋 Bonjour, je suis Cédric Sende
-### Data Analyst & Expert en Aide à la Décision Stratégique 🇨🇩 🇧🇪
-
-
-
-## 🎯 Ma Vision en 2026
-J'aide les PME, organisations locales et internationales (ONG, Ambassades) et les institutions publiques en **RDC** à transformer le "chaos des données" en **clarté stratégique**. Mon métier n'est pas de faire des graphiques, mais de garantir que chaque décision est basée sur des faits réels pour maximiser l'impact social et financier.
+# Cédric Sende
+### Partenaire Stratégique & Analyste de Données 
+**Kinshasa, RD Congo | Expertise Institutionnelle & Performance Durable**
 
 ---
 
-## 💼 Expertise & Impact
-* **Gouvernance & Sécurité :** Expert dans la gestion de données sensibles (ex-DGM), garantissant l'intégrité et la lutte contre la fraude.
-* **Efficience Administrative :** Optimisation des processus complexes pour réduire les coûts et le temps de traitement (ex-Ambassade de Belgique).
-* **Data Storytelling :** Capacité à expliquer des analyses complexes de manière simple pour les directeurs et les bailleurs de fonds (USAID, PATH, etc.).
+## 💡 Ma Mission : Rendre la donnée utile et humaine
+Dans un monde saturé d'informations, mon rôle est de créer de la clarté. Avec plus de 10 ans d'expérience au service d'institutions de prestige (Ambassade de Belgique, DGM), je transforme les chiffres en récits concrets pour aider les leaders à prendre des décisions responsables et impactantes en RDC.
+
+Mon approche repose sur trois piliers :
+1. **L'Intégrité :** Garantir la fiabilité et la sécurité des données sensibles.
+2. **La Simplicité :** Traduire la complexité technique en solutions compréhensibles par tous.
+3. **L'Impact :** Ne pas se contenter d'analyser, mais agir pour optimiser les ressources et sauver du temps.
 
 ---
 
-## 🛠 Ma Boîte à Outils (Tech Stack)
+## 🛠 Savoir-Faire & Outils
 
-| Domaine | Outils & Technologies |
-| :--- | :--- |
-| **Analyse & Visualisation** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) |
-| **Data Engineering** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
-| **Management & CRM** | ![Zoho](https://img.shields.io/badge/Zoho-EC2227?style=for-the-badge&logo=zoho&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white) |
+### 📈 Analyse & Pilotage
+Maîtrise avancée de **Power BI**, **Tableau** et **Excel**. Je conçois des tableaux de bord qui ne sont pas de simples rapports, mais de véritables outils de gestion quotidienne pour les directions générales.
 
----
+### ⚙️ Ingénierie & Flux
+Expertise en **SQL** et **Python** pour l'extraction et le nettoyage de données. Je me spécialise dans la création de ponts entre des systèmes différents pour unifier l'information.
 
-## 🚀 Projets "Signature" (Focus RDC)
-* [📦 Optimisation Supply Chain Kinshasa](./RDC-Supply-Chain-Optimization) : Réduction des pertes logistiques via l'analyse prédictive.
-* [🏥 Monitoring Impact Santé (ONG)](./NGO-Impact-Monitoring-Dashboard) : Suivi des indicateurs de santé pour l'aide à la décision humanitaire.
-* [🛡️ Audit & Intégrité des Données](./Data-Integrity-Fraud-Detection) : Système de détection d'anomalies pour les flux administratifs souverains.
+### 🤝 Gestion & Stratégie
+Accompagnement au changement via des outils CRM (**Zoho, HubSpot, Vtiger, Odoo**) et formation des équipes locales pour pérenniser la culture de la donnée au sein des organisations.
 
 ---
 
-## 📫 Me contacter
-* **LinkedIn :** https://www.linkedin.com/in/c%C3%A9dric-sende-057aa2387/
-* **Email :** sende.cedric@hotmail.com
-* **Localisation :** Kinshasa, République Démocratique du Congo
+## 🚀 Projets "Signature" (Impact RDC)
+
+* **Optimisation de la Supply Chain à Kinshasa**
+  *Analyse prédictive pour réduire les pertes logistiques et sécuriser les circuits de distribution.*
+
+* **Monitoring d'Impact pour la Santé Publique (ONG)**
+  *Suivi des indicateurs clés pour optimiser l'allocation des fonds humanitaires sur le terrain.*
+
+* **Gouvernance et Intégrité des Données Administratives**
+  *Mise en place de systèmes de détection d'anomalies pour renforcer la transparence institutionnelle.*
 
 ---
-*« En 2026, la donnée est le nouveau pétrole de la RDC, et je suis là pour aider les leaders à la raffiner. »*
+
+## 📫 Dialoguons ensemble
+Je suis toujours ouvert à discuter de nouveaux défis ou de collaborations visant à booster la transformation digitale en Afrique Centrale.
+
+- **Email :** sende.cedric@hotmail.com
+- **LinkedIn :** [Lien vers votre profil LinkedIn]
+- **Téléphone :** +243 82 844 69 54
+
+---
+*"Transformer le chaos en clarté pour bâtir une gestion plus juste et plus efficace."*
